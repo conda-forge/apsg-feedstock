@@ -1,5 +1,5 @@
 {% set name = "apsg" %}
-{% set version = "2.1.0" %}
+{% set version = "2.1.1" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 15c61965978b814e81fe9bbca2ea8195178855f8c5afbbb6d190b9fe8cf860d0
+  sha256: 55d568800ec21fc1acf7dfb4a619421bb182b7ad363737bb61cc598a64b3335a
 
 build:
   number: 0
